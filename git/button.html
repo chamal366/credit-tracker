@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Button Example</title>
+    </head>
+
+    <body>
+        <h1>Here I have made a button using  html and css only</h1>
+        <a href = "https://www.google.com" target = "_top" title = "Google is a search engine">
+            <button style="font-size: 15px; background-color: lightgray; border-color: pink; border-radius: 5px">click me to visit google!</button>
+        </a>
+
+
+        <button onclick="myfunction()" style="font-size: 15px; background-color: lightgray; border-color: pink; border-radius: 5px">click me!</button>
+        <p id="playing">hello</p>
+        <script>
+            function myfunction(){
+                document.getElementById("playing").innerHTML = "you have clicked the button";
+            }
+        </script>
+    </body>
+</html>
